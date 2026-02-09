@@ -1,1 +1,4 @@
-Welcome to the Test-Doc- wiki!
+
+| col1 | col2 |
+--- | --- |
+| text1 | text2 |
